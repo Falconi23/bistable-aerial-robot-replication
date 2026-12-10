@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.asv
+# IEEE-copyrighted material: crops of the published figures and images containing them
+figures/paper_originals/
+figures/comparison_*.png
